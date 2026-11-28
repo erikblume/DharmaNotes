@@ -1,0 +1,7 @@
+# DharmaNotes → GitHub: only the wiki and the curator's notes are tracked.
+# Everything else (talk audio, the CBETA canon, raw sources, builds, outputs) stays local.
+/*
+!/.gitignore
+!/wiki/
+!/notes/
+.DS_Store
