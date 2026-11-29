@@ -119,3 +119,4 @@ Loan Thuy Nguyen's 2019 dissertation at the University of the West (*New Buddhis
 - [[talk-2026-09-17-so-to-truc-lam-10]] — Part 10: lost works, *Đăng Bảo Đài Sơn* and *Xuân vãn*, "a life worth living"
 - [[truc-lam-pilgrimage]] — a living pilgrimage itinerary of classical and modern Trúc Lâm sites
 - [[talk-2026-10-29-nhi-to-phap-loa-1]] — the agarwood-incense saying; his revival of Trúc Lâm as the "merit of the line"
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — made the speaker recite the *Heart Sutra* day and night for three months; his translation of Trần Minh Tông's eulogy for Pháp Loa

@@ -4,7 +4,7 @@
 
 **Sources**: talks/2026-05-20-PhuocTinh11/ (Clip 01); talks/2026-05-21-PhuocTinh12/; talks/2026-10-29-ThichPhuocTinh/; talks/2026-11-05-ThichPhuocTinh/; raw/03_釋醒覺_越南李陳時代禪詩的意境.pdf
 
-**Last updated**: 2026-11-06 (Dharma words from [[talk-2026-11-05-nhi-to-phap-loa-2]]) — earlier 2026-10-30 (career, work and poems from [[talk-2026-10-29-nhi-to-phap-loa-1]]) — earlier 2026-10-23 (link to [[truc-lam-pilgrimage]]) — earlier 2026-10-23 (link to [[jingde-chuandeng-lu]]) — earlier 2026-10-22 (backlink to [[talk-2026-09-10-so-to-truc-lam-9]]) — earlier 2026-06-08
+**Last updated**: 2026-11-28 (encounter dialogues and last days from [[talk-2026-11-26-nhi-to-phap-loa-3]]) — earlier 2026-11-06 (Dharma words from [[talk-2026-11-05-nhi-to-phap-loa-2]]) — earlier 2026-10-30 (career, work and poems from [[talk-2026-10-29-nhi-to-phap-loa-1]]) — earlier 2026-10-23 (link to [[truc-lam-pilgrimage]]) — earlier 2026-10-23 (link to [[jingde-chuandeng-lu]]) — earlier 2026-10-22 (backlink to [[talk-2026-09-10-so-to-truc-lam-9]]) — earlier 2026-06-08
 
 ---
 
@@ -88,6 +88,15 @@ Pháp Loa died in 1330 at age 46 — the "more than forty years" of the verse co
 
 Pháp Loa's discovery on the road illustrates one of the four dimensions of Trần Nhân Tông's worldly engagement (nhập thế): **talent-scouting** (tuyển nhân tài). The First Patriarch's journeys were not purely devotional walks; they were also active searches for the rare human being capable of carrying the lineage forward. Thích Phước Tịnh compares this to the practice of major American corporations recruiting from secondary schools — identifying and cultivating talent long before it would naturally surface.
 
+## Encounter dialogues and last days
+
+Thích Phước Tịnh's third Pháp Loa talk ([[talk-2026-11-26-nhi-to-phap-loa-3]]) reads two encounter dialogues and the account of his death from a modern Vietnamese translation of the *Tam Tổ Thực Lục*:
+
+- **"The realm of Chan has no desire…"** — Pháp Loa answers a testing monk by pointing into empty space; to the jibe "the spittle of the ancients" he replies, "Each time it is raised, it is new."
+- **"What is the assembly doing?"** — to monks reciting "Buddha-mind": "If you say mind, mind is not Buddha; if you say Buddha, Buddha is not mind."
+- **His summary of his works**: over 1,300 Buddha images; 2 great monasteries; 5 stupas; over 200 Sangha halls; over 15,000 ordained; one Tripiṭaka printed; over 3,000 disciples who attained the Dharma, six of them great masters.
+- **Last illness (1330)**: taken ill on the 5th day of the 2nd month while lecturing the *Avataṃsaka*; the exchange with [[huyen-quang]] — "sleeping and waking are one… illness has nothing to do with It" — ends with Pháp Loa kicking Huyền Quang out. On the 1st of the 3rd month the retired emperor Trần Minh Tông visited; on the 3rd, asked for a verse, Pháp Loa wrote the death verse above, threw down the brush and died. The emperor conferred the title **Tịnh Trí Tôn giả** (淨智尊者), named the stupa **Viên Thông** (圓通), gave ten taels of gold for it, and wrote a eulogy. The speaker gives the age as 47 (traditional Vietnamese count). *(Source as read by the speaker; Hán original not checked.)*
+
 ## Related pages
 
 - [[tran-nhan-tong]]
@@ -101,3 +110,4 @@ Pháp Loa's discovery on the road illustrates one of the four dimensions of Tr�
 - [[truc-lam-pilgrimage]] — a living pilgrimage itinerary of classical and modern Trúc Lâm sites
 - [[talk-2026-10-29-nhi-to-phap-loa-1]] — Nhị Tổ Pháp Loa, Part 1: career, work, lingering fragrance, poems
 - [[talk-2026-11-05-nhi-to-phap-loa-2]] — Nhị Tổ Pháp Loa, Part 2: the Dharma words
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — Nhị Tổ Pháp Loa, Part 3: encounter dialogues and last days

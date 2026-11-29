@@ -32,3 +32,4 @@ Huyền Quang's story is the principal historical evidence [[thich-phuoc-tinh]] 
 - [[talk-2026-05-20-phuoc-tinh-11]]
 - [[truc-lam-pilgrimage]] — a living pilgrimage itinerary of classical and modern Trúc Lâm sites
 - [[talk-2026-10-29-nhi-to-phap-loa-1]] — receives the Dharma from Pháp Loa (1317, per the speaker); entered as Pháp Loa's junior
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — attends Pháp Loa's last illness (1330): the sleep-talk dialogue and the kick; the speaker's view that Trúc Lâm declined under Huyền Quang

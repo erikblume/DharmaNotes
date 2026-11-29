@@ -94,4 +94,4 @@ His talks blend close reading of historical biography with practical instruction
 - Curator-only (not a wiki page): `curator-notes/thich-phuoc-tinh-political-remarks.md` — political asides cut from talk translations, kept verbatim for later study
 - [[talk-2026-09-10-so-to-truc-lam-9]]
 - [[talk-2026-09-17-so-to-truc-lam-10]]
-- [[talk-2026-10-29-nhi-to-phap-loa-1]] · [[talk-2026-11-05-nhi-to-phap-loa-2]] — Nhị Tổ Pháp Loa, Part 1 (new series)
+- [[talk-2026-10-29-nhi-to-phap-loa-1]] · [[talk-2026-11-05-nhi-to-phap-loa-2]] · [[talk-2026-11-26-nhi-to-phap-loa-3]] — Nhị Tổ Pháp Loa, Parts 1–3

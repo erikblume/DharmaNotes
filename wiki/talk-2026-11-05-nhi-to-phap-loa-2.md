@@ -92,3 +92,4 @@ Patriarchs who claimed a "special transmission outside the teaching" still never
 - [[thich-thanh-tu]]
 - [[thich-phuoc-tinh]]
 - [[sudhana-wonderful-peak]] — the Wonderful Peak episode in the sutra, Chengguan, Li Tongxuan and *Blue Cliff Record* 23
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — Part 3: encounter dialogues and last days

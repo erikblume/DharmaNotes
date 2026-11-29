@@ -124,3 +124,4 @@ He also mentions a third poem, an elegy for Pháp Loa by a retired emperor; see 
 - [[thich-phuoc-tinh]]
 - [[xu-yun-dharma-words]] — Xuyun's "demon of impermanence" passage, which the speaker's warning echoes
 - [[talk-2026-11-05-nhi-to-phap-loa-2]] — Part 2: the Dharma words
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — Part 3: encounter dialogues and last days

@@ -4,4 +4,5 @@
 !/.gitignore
 !/wiki/
 !/notes/
+!/output/
 .DS_Store

@@ -1704,3 +1704,15 @@ Source: talks/2026-11-15-RetreatTalk-7/ (MIC019 and MIC020 transcripts). The tea
 - `Claude.md`:
   - `notes/` added to the folder structure.
   - New sections "Curator notes (`notes/`)" (read only when asked, never modify) and "GitHub (`.gitignore`)" (desktop edits the wiki; laptop reads the wiki and writes notes; curator pushes with GitHub Desktop).
+
+## 2026-11-28 — Talk ingest: Nhị Tổ Pháp Loa, Part 3 (2026-11-26, Thích Phước Tịnh)
+
+- Source: `talks/2026-11-26-ThichPhuocTinh/PhapLoa-3-ThichPhuocTinh.txt` (single file, ~14k words).
+- `output/talk-2026-11-26-nhi-to-phap-loa-3-english.md` (new) — full translation, 15 footnotes (CBETA: X83 no. 1578; T48 nos. 2005, 2003, 2008; T51 nos. 2076, 2077).
+- `pdf-notes/2026-11-26-nhi-to-phap-loa-3.txt`, `build/build_2026-11-26-nhi-to-phap-loa-3.py`, `output/talk-2026-11-26-nhi-to-phap-loa-3.pdf` (33 pp.) — new.
+- `wiki/talk-2026-11-26-nhi-to-phap-loa-3.md` (new) — synopsis, themes, passages, editorial note (speaker's conflations; facts to check; copyright).
+- `wiki/phap-loa.md` — new section "Encounter dialogues and last days" (works, death, Tịnh Trí title, Viên Thông stupa).
+- Backlinks: huyen-quang, tue-trung-thuong-si, thich-thanh-tu, thich-phuoc-tinh, Part 1 and Part 2 talk pages.
+- `wiki/glossary.md` — 12 terms, 6 names (see its Last updated line).
+- `wiki/index.md` — Dharma Talks row.
+- No political remarks logged.

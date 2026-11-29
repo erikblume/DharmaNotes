@@ -273,3 +273,4 @@ See [[talk-2026-04-23-phuoc-tinh-7]], [[talk-2026-04-30-phuoc-tinh-8]], [[talk-2
 - [[talk-2026-09-10-so-to-truc-lam-9]] — Part 9: Trần Nhân Tông's final year and death; death verse; "Sun-face Buddha"
 - [[dahui-yulu]] · [[khoa-hu-luc]]
 - [[talk-2026-09-17-so-to-truc-lam-10]] — Part 10: lost works, *Đăng Bảo Đài Sơn* and *Xuân vãn*, "a life worth living"
+- [[talk-2026-11-26-nhi-to-phap-loa-3]] — "eyebrows across, nose straight down" quoted as the first concluding lesson
